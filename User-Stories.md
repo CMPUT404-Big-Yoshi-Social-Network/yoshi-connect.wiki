@@ -35,5 +35,11 @@
 | 32 | As an author, I want to like posts that I can access. |
 | 33 | As an author, my server will know about my friends. |
 | 34 | As an author, When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend. |
-| 34 |  |
-| 34 |  |
+| 34 | As an author, I want to know if I have friend requests. |
+| 35 | As an author I should be able to browse the public posts of everyone. |
+| 36 | As a server admin, I want to be able to add nodes to share with. |
+| 37 | As a server admin, I want to be able to remove nodes and stop sharing with them. |
+| 38 | As a server admin, I can limit nodes connecting to me via authentication. |
+| 39 | As a server admin, node to node connections can be authenticated with HTTP Basic Auth. |
+| 40 | As a server admin, I can disable the node to node interfaces for connections that are not authenticated! |
+| 41 | As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images). |
