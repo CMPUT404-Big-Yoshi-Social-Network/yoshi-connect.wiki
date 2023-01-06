@@ -1,10 +1,8 @@
-Welcome to the yoshi-connect wikipedia!
-
-# CMPUT 404 Social Distribution Project
+## CMPUT 404 Social Distribution Project
 
 [Associated GitHub](https://github.com/abramhindle/CMPUT404-project-socialdistribution)
 
-# Team Members
+## Team Members
 
 - Kezziah Ayuno
 - Omar Niazie
@@ -12,6 +10,6 @@ Welcome to the yoshi-connect wikipedia!
 - Allan Ma
 - Tommy Sandanasamy
 
-# License 
+## License 
 
 Apache License 2.0
