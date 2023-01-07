@@ -2,8 +2,8 @@
 
 ## Agenda 
 
-- [] Discuss project description 
-- [] Standup 
+- [ ] Discuss project description 
+- [ ] Standup 
 
 ## Notes 
 
