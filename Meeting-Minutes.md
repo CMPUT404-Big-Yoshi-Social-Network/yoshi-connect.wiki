@@ -21,6 +21,7 @@ Expectations:
 
 Need: 
 - Two other groups to work this
+    - We have: Matt's group, who else?
 
 Scenario: 
 - Log into SocialDistribution 
