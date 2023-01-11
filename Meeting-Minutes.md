@@ -63,8 +63,8 @@ Scenario Summary:
 - [ ] UML (Rough) (Designated to: Kezziah)
 - [ ] Add description to GitHub (Designated to: Kezziah) 
 - [x] Decide a website name 
-- [ ] Deciding frameworks (Designated to: Alinn) 
-- [ ] Deciding frameworks (Designated to: Omar) 
-- [ ] Deciding frameworks (Designated to: Tommy) 
-- [ ] Deciding frameworks (Designated to: Allan) 
-- [ ] Deciding frameworks (Designated to: Kezziah) 
+- [ ] Deciding frameworks (Designated to: Alinn) -- Search up and list out the pros and cons and what you prefer
+- [ ] Deciding frameworks (Designated to: Omar) -- Search up and list out the pros and cons and what you prefer
+- [ ] Deciding frameworks (Designated to: Tommy) -- Search up and list out the pros and cons and what you prefer
+- [ ] Deciding frameworks (Designated to: Allan) -- Search up and list out the pros and cons and what you prefer
+- [ ] Deciding frameworks (Designated to: Kezziah) -- Search up and list out the pros and cons and what you prefer
