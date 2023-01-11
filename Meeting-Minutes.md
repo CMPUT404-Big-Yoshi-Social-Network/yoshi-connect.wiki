@@ -1,10 +1,10 @@
-# ???
+# 01/11/2022
 
 ## Agenda 
 
-- [ ] Discuss project description 
-    - [ ] Add description of Yoshi Connect to repo 
-- [ ] Standup 
+- [x] Discuss project description 
+    - [ ] Add description of Yoshi Connect to repo -- Assigned to Kezziah 
+- [x] Standup 
 
 ## Notes 
 
@@ -19,12 +19,20 @@ Expectations:
         - Similar to [Activity Pub](https://www.w3.org/TR/activitypub/)
 - Encryption and security is “secondary” to keep project simple and restful 
 
+Design: 
+- For you page (ref. Old YouTube, TikTok, Reddit) 
+- Layers: Public (Everyone), Friends, DMs
+- Focus: Inbox "Homepage" -- Subscribed 
+
 Need: 
 - Two other groups to work this
-    - We have: Matt's group, who else?
+    - We have: Matt's group, who else? -- Assigned to Omar to find
+
+User Stories: 
+- Node specification
 
 Scenario: 
-- Log into SocialDistribution 
+- Log into SocialDistribution (Yoshi Connect)
 - See stream filled with posts that arrived in my inbox 
 - Browse the new posts and click like on anything by friend Steph (another node) 
 - When I click like, node sends a like object to Steph’s inbox that references her post
@@ -47,7 +55,16 @@ Scenario Summary:
 - Likes, Comments, Public Posts, Friends Only Posts, Private Posts, are all sent to the inbox of the author 
 
 ## Next week 
-- [ ] Decide our two groups we coordinate with 
-- [ ] Finish outlining user stories (expectations, etc.) 
-- [ ] Rough draft of surface level designs 
-- [ ] Decide a website name 
+- [ ] Decide our two groups we coordinate with (Designated to: Omar) 
+- [ ] Finish outlining user stories (expectations, etc.) (Designated to: Tommy) 
+- [ ] Rough draft of surface level designs (Designated to: Alinn; Note: Ref. to Omar to see example site)
+   - Ideally: Color Scheme, Storyboard rough draft
+   - Share posts in the website to other websites (Optional feature)
+- [ ] UML (Rough) (Designated to: Kezziah)
+- [ ] Add description to GitHub (Designated to: Kezziah) 
+- [x] Decide a website name 
+- [ ] Deciding frameworks (Designated to: Alinn) 
+- [ ] Deciding frameworks (Designated to: Omar) 
+- [ ] Deciding frameworks (Designated to: Tommy) 
+- [ ] Deciding frameworks (Designated to: Allan) 
+- [ ] Deciding frameworks (Designated to: Kezziah) 
