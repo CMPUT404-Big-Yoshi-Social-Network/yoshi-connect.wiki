@@ -80,6 +80,9 @@ Scenario Summary:
 
 ## Notes 
 
+- Made a new section: Storyboard, UML, and Frontend spec on wiki
+- Should we have a backend section so we all stay on the same page? 
+
 ### Suggested frameworks and why
 
 - I suggest: ReactJS (Frontend) with Bootstrap, NodeJS / Heroku (Backend) 
