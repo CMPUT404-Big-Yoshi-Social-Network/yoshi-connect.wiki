@@ -60,14 +60,14 @@ Scenario Summary:
 - [ ] Rough draft of surface level designs (Designated to: Alinn; Note: Ref. to Omar to see example site)
    - Ideally: Color Scheme, Storyboard rough draft
    - Share posts in the website to other websites (Optional feature)
-- [ ] UML (Rough) (Designated to: Kezziah)
-- [ ] Add description to GitHub (Designated to: Kezziah) 
+- [x] UML (Rough) (Designated to: Kezziah)
+- [x] Add description to GitHub (Designated to: Kezziah) 
 - [x] Decide a website name 
 - [ ] Deciding frameworks (Designated to: Alinn) -- Search up and list out the pros and cons and what you prefer
 - [ ] Deciding frameworks (Designated to: Omar) -- Search up and list out the pros and cons and what you prefer
 - [ ] Deciding frameworks (Designated to: Tommy) -- Search up and list out the pros and cons and what you prefer
 - [ ] Deciding frameworks (Designated to: Allan) -- Search up and list out the pros and cons and what you prefer
-- [ ] Deciding frameworks (Designated to: Kezziah) -- Search up and list out the pros and cons and what you prefer
+- [x] Deciding frameworks (Designated to: Kezziah) -- Search up and list out the pros and cons and what you prefer
 
 # 01/18/2022
 
@@ -77,9 +77,16 @@ Scenario Summary:
 - [ ] Verify additional group to work with (Omar)
 - [ ] Verify User Stories specs are drafted (Tommy)
 - [ ] Update on design progress (Alinn)
+- [ ] Discuss UML (Kezziah)
 
 ## Notes 
 
 ### Suggested frameworks and why
+
+- I suggest: ReactJS (Frontend) with Bootstrap, NodeJS / Heroku (Backend) 
+    - Why: I have worked loosely with ReactJS Bootstrap and NodeJS; can work with Heroku too (no preference here) 
+        - React is super popular and as beginners, I think there is a lot of resources we can rely on; Bootstrap also has a lot of nice frontend aspects 
+        - NodeJS is known to be very good with React (Both frontend and backend libraries use the same JavaScript language); not sure if we will go through this in class or not?
+        - Heroku with React is also good and Heroku has simple interface and might be easier to use than NodeJS; also I think we go over it in-class
 
 ## Next week 
