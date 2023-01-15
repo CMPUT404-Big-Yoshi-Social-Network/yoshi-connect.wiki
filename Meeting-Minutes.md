@@ -3,7 +3,7 @@
 ## Agenda 
 
 - [x] Discuss project description 
-    - [ ] Add description of Yoshi Connect to repo -- Assigned to Kezziah 
+    - [x] Add description of Yoshi Connect to repo -- Assigned to Kezziah 
 - [x] Standup 
 
 ## Notes 
