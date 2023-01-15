@@ -89,7 +89,7 @@ Scenario Summary:
     - Why: I have worked loosely with ReactJS Bootstrap and NodeJS; can work with Heroku too (no preference here) 
         - React is super popular and as beginners, I think there is a lot of resources we can rely on; Bootstrap also has a lot of nice frontend aspects 
         - NodeJS is known to be very good with React (Both frontend and backend libraries use the same JavaScript language); not sure if we will go through this in class or not?
-        - Heroku with React is also good and Heroku has simple interface and might be easier to use than NodeJS; also I think we go over it in-class
+        - Heroku is good and Heroku has simple interface; also I think we go over it in-class
 
 ## Next week 
 - [ ] Refine UML
