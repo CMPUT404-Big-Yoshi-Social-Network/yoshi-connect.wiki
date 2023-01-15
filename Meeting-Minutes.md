@@ -92,3 +92,4 @@ Scenario Summary:
         - Heroku with React is also good and Heroku has simple interface and might be easier to use than NodeJS; also I think we go over it in-class
 
 ## Next week 
+- [ ] Refine UML
