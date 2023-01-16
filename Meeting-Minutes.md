@@ -77,6 +77,7 @@ Scenario Summary:
 - [ ] Verify User Stories specs are drafted (Tommy)
 - [ ] Update on design progress (Alinn)
 - [ ] Discuss UML (Kezziah)
+- [ ] Assign milestones (Tommy?)
 
 ## Notes 
 
