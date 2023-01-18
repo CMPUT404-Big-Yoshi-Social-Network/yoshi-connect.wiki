@@ -54,44 +54,55 @@ Scenario Summary:
 - Likes, Comments, Public Posts, Friends Only Posts, Private Posts, are all sent to the inbox of the author 
 
 ## Next week 
-- [ ] Decide our two groups we coordinate with (Designated to: Omar) 
-- [ ] Finish outlining user stories (expectations, etc.) (Designated to: Tommy) 
-- [ ] Rough draft of surface level designs (Designated to: Alinn; Note: Ref. to Omar to see example site)
-   - Ideally: Color Scheme, Storyboard rough draft
-   - Share posts in the website to other websites (Optional feature)
+- [x] Finish outlining user stories (expectations, etc.) (Designated to: Tommy) 
 - [x] UML (Rough) (Designated to: Kezziah)
 - [x] Add description to GitHub (Designated to: Kezziah) 
 - [x] Decide a website name 
-- [ ] Deciding frameworks (Designated to: Alinn) -- Search up and list out the pros and cons and what you prefer
-- [ ] Deciding frameworks (Designated to: Omar) -- Search up and list out the pros and cons and what you prefer
-- [ ] Deciding frameworks (Designated to: Tommy) -- Search up and list out the pros and cons and what you prefer
-- [ ] Deciding frameworks (Designated to: Allan) -- Search up and list out the pros and cons and what you prefer
+- [x] Deciding frameworks (Designated to: Alinn) -- Search up and list out the pros and cons and what you prefer
+- [x] Deciding frameworks (Designated to: Omar) -- Search up and list out the pros and cons and what you prefer
+- [x] Deciding frameworks (Designated to: Tommy) -- Search up and list out the pros and cons and what you prefer
+- [x] Deciding frameworks (Designated to: Allan) -- Search up and list out the pros and cons and what you prefer
 - [x] Deciding frameworks (Designated to: Kezziah) -- Search up and list out the pros and cons and what you prefer
 
 # 01/18/2022
 
 ## Agenda 
-
-- [ ] Discuss frameworks + choose frameworks (Everyone)
-- [ ] Verify additional group to work with (Omar)
-- [ ] Verify User Stories specs are drafted (Tommy)
-- [ ] Update on design progress (Alinn)
+- [x] Discuss frameworks + choose frameworks (Everyone)
+- [x] Verify User Stories specs are drafted (Tommy)
+- [x] Update on design progress (Alinn)
 - [ ] Discuss UML (Kezziah)
-- [ ] Assign milestones (Tommy?)
+- [x] Assign milestones (Tommy)
 
 ## Notes 
-
 - Made a new section: Storyboard, UML, and Frontend spec on wiki
 - Should we have a backend section so we all stay on the same page? 
 
 ### Suggested frameworks and why
-
 - I suggest: ReactJS (Frontend) with Bootstrap, NodeJS / Heroku (Backend) 
     - Why: I have worked loosely with ReactJS Bootstrap and NodeJS; can work with Heroku too (no preference here) 
         - React is super popular and as beginners, I think there is a lot of resources we can rely on; Bootstrap also has a lot of nice frontend aspects 
         - NodeJS is known to be very good with React (Both frontend and backend libraries use the same JavaScript language); not sure if we will go through this in class or not?
         - Heroku is good and Heroku has simple interface; also I think we go over it in-class
         - I (Omar) have some experience with deploying NodeJS on Heroku as well because of my Discord bot.
+- **Final choice:**
+    - NodeJS (Backend) 
+        - Express.js
+    - MongoDB (Database) 
+    - ReactJS w/ Bootstrap (Frontend) 
+- No light mode, only dark mode 
 
 ## Next week 
-- [ ] Refine UML
+- [ ] Refine UML (Designated to: Kezziah) 
+   - [ ] Separate ServerAdmin and Server
+   - [ ] Combine post responsibilities on Author
+   - [ ] Have consistent identity remove on Author 
+   - [ ] Stream note on Author 
+   - [ ] Other authors cannot modify other authors' posts is for Server
+   - [ ] Create a Profile object coupled with Author 
+   - [ ] Remove Google thing in Author
+- [ ] Rough draft of surface level designs (Designated to: Alinn; Note: Ref. to Omar to see example site)
+   - Ideally: 
+       - [x] Color Scheme
+       - [ ] Storyboard rough draft
+- [ ] Decide our two groups we coordinate with (Designated to: Omar) 
+- [ ] List the unsure User Stories to be posted for clarification on eClass (Designated to: Tommy) 
