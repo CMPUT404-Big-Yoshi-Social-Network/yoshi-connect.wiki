@@ -91,6 +91,7 @@ Scenario Summary:
         - React is super popular and as beginners, I think there is a lot of resources we can rely on; Bootstrap also has a lot of nice frontend aspects 
         - NodeJS is known to be very good with React (Both frontend and backend libraries use the same JavaScript language); not sure if we will go through this in class or not?
         - Heroku is good and Heroku has simple interface; also I think we go over it in-class
+        - I (Omar) have some experience with deploying NodeJS on Heroku as well because of my Discord bot.
 
 ## Next week 
 - [ ] Refine UML
