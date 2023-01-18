@@ -106,3 +106,4 @@ Scenario Summary:
        - [ ] Storyboard rough draft
 - [ ] Decide our two groups we coordinate with (Designated to: Omar) 
 - [ ] List the unsure User Stories to be posted for clarification on eClass (Designated to: Tommy) 
+    - [ ] Allan posts eClass post about User Stories
