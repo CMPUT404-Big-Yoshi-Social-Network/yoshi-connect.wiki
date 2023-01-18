@@ -14,10 +14,10 @@
 
 - [ ] Use Python 3.6+ (otherwise get approval)
 - [ ] Use Django or Flask (otherwise get approval)
-- [ ] Must run on one of the following:
+- Must run on one of the following:
     - [ ] Provided VMs
-    - [ ] Heroku
-    - [ ] License your code properly (use an OSI approved license)
+    - [x] Heroku
+    - [x] License your code properly (use an OSI approved license)
         - Put your name (or some representation of you like GeneralHuxFan768) on it!
 
 ## License 
