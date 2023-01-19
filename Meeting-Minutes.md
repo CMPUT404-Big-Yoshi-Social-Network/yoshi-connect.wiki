@@ -70,7 +70,7 @@ Scenario Summary:
 - [x] Discuss frameworks + choose frameworks (Everyone)
 - [x] Verify User Stories specs are drafted (Tommy)
 - [x] Update on design progress (Alinn)
-- [ ] Discuss UML (Kezziah)
+- [x] Discuss UML (Kezziah)
 - [x] Assign milestones (Tommy)
 
 ## Notes 
@@ -92,14 +92,14 @@ Scenario Summary:
 - No light mode, only dark mode 
 
 ## Next week 
-- [ ] Refine UML (Designated to: Kezziah) 
-   - [ ] Separate ServerAdmin and Server
-   - [ ] Combine post responsibilities on Author
-   - [ ] Have consistent identity remove on Author 
-   - [ ] Stream note on Author 
-   - [ ] Other authors cannot modify other authors' posts is for Server
-   - [ ] Create a Profile object coupled with Author 
-   - [ ] Remove Google thing in Author
+- Refine UML (Designated to: Kezziah) 
+   - [x] Separate ServerAdmin and Server
+   - [x] Combine post responsibilities on Author
+   - [x] Have consistent identity remove on Author 
+   - [x] Stream note on Author 
+   - [x] Other authors cannot modify other authors' posts is for Server
+   - [x] Create a Profile object coupled with Author 
+   - [x] Remove Google thing in Author
 - [ ] Rough draft of surface level designs (Designated to: Alinn; Note: Ref. to Omar to see example site)
    - Ideally: 
        - [x] Color Scheme
@@ -107,3 +107,20 @@ Scenario Summary:
 - [ ] Decide our two groups we coordinate with (Designated to: Omar) 
 - [ ] List the unsure User Stories to be posted for clarification on eClass (Designated to: Tommy) 
     - [ ] Allan posts eClass post about User Stories
+
+# 01/18/2022
+
+## Agenda 
+- [ ] CRC / UML Discussion (Kezziah)
+- [ ] Update on Storyboards / Interface design (Alinn)
+- [ ] Did we get clarification on the User Stories? (Tommy / Allan)
+- [ ] Did we find another team to couple with? (Omar)
+
+## Notes 
+- Reminder: Application architecture
+    - NodeJS (Backend) 
+        - Express.js
+    - MongoDB (Database) 
+    - ReactJS w/ Bootstrap (Frontend) 
+
+## Next week
