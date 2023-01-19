@@ -100,11 +100,11 @@ Scenario Summary:
    - [x] Other authors cannot modify other authors' posts is for Server
    - [x] Create a Profile object coupled with Author 
    - [x] Remove Google thing in Author
-- [ ] Rough draft of surface level designs (Designated to: Alinn; Note: Ref. to Omar to see example site)
+- Rough draft of surface level designs (Designated to: Alinn; Note: Ref. to Omar to see example site)
    - Ideally: 
        - [x] Color Scheme
        - [ ] Storyboard rough draft
-- [ ] Decide our two groups we coordinate with (Designated to: Omar) 
+- [ ]Decide our two groups we coordinate with (Designated to: Omar) 
 - [ ] List the unsure User Stories to be posted for clarification on eClass (Designated to: Tommy) 
     - [ ] Allan posts eClass post about User Stories
 
