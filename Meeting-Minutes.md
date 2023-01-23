@@ -114,7 +114,7 @@ Scenario Summary:
 - [ ] CRC / UML Discussion (Kezziah)
 - [ ] Update on Storyboards / Interface design (Alinn)
 - [ ] Did we get clarification on the User Stories? (Tommy / Allan)
-- [ ] Did we find another team to couple with? (Omar)
+- [x] Did we find another team to couple with? (Omar)
 
 ## Notes 
 - Reminder: Application architecture
