@@ -103,18 +103,37 @@ Scenario Summary:
 - Rough draft of surface level designs (Designated to: Alinn; Note: Ref. to Omar to see example site)
    - Ideally: 
        - [x] Color Scheme
-       - [ ] Storyboard rough draft
-- [ ]Decide our two groups we coordinate with (Designated to: Omar) 
-- [ ] List the unsure User Stories to be posted for clarification on eClass (Designated to: Tommy) 
-    - [ ] Allan posts eClass post about User Stories
+- [x] Decide our two groups we coordinate with (Designated to: Omar) 
+- [x] List the unsure User Stories to be posted for clarification on eClass (Designated to: Tommy) 
+    - [x] Allan posts eClass post about User Stories
 
-# 01/18/2022
+# 01/25/2022
 
 ## Agenda 
-- [ ] CRC / UML Discussion (Kezziah)
+- [x] UML Discussion (Kezziah)
+- [x] Update on Storyboards / Interface design (Alinn)
+- [x] Did we get clarification on the User Stories? (Tommy / Allan)
+- [x] Did we find another team to couple with? (Omar)
+
+## Notes 
+- Reminder: Application architecture
+    - NodeJS (Backend) 
+        - Express.js
+    - MongoDB (Database) 
+    - ReactJS w/ Bootstrap (Frontend) 
+- Two Groups: Matt and Leen
+
+## Next week
+    - [ ] Storyboard rough draft (Designated to: Alinn)
+    - [ ] UML (Designated to: Kezziah) 
+    - [ ] Clarification on User Stories (Designated to: Tommy) 
+
+# ????
+
+## Agenda 
+- [ ] UML Discussion (Kezziah)
 - [ ] Update on Storyboards / Interface design (Alinn)
 - [ ] Did we get clarification on the User Stories? (Tommy / Allan)
-- [x] Did we find another team to couple with? (Omar)
 
 ## Notes 
 - Reminder: Application architecture
