@@ -10,6 +10,11 @@
 - Allan Ma
 - Tommy Sandanasamy
 
+## Linked Servers 
+- Justin M. Group ADD REPO LINKS 
+- Hari Group ADD REPO LINKS
+- Matt Group ADD REPO LINKS
+
 ## Restrictions
 
 - [ ] Use Python 3.6+ (otherwise get approval)
