@@ -134,6 +134,9 @@ Scenario Summary:
 - [ ] UML Discussion (Kezziah)
 - [ ] Update on Storyboards / Interface design (Alinn)
 - [ ] Did we get clarification on the User Stories? (Tommy / Allan)
+- [ ] Discussing initialization of code base 
+- [ ] Update on Groups 
+- [ ] Follow-up on questions 
 
 ## Notes 
 - Reminder: Application architecture
