@@ -137,6 +137,7 @@ Scenario Summary:
 - [ ] Discussing initialization of code base 
 - [ ] Update on Groups 
 - [ ] Follow-up on questions 
+- [ ] Split up the User Stories for P1
 
 ## Notes 
 - Reminder: Application architecture
