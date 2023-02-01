@@ -11,9 +11,9 @@
 - Tommy Sandanasamy
 
 ## Linked Servers 
-- Justin M. Group ADD REPO LINKS 
-- Hari Group ADD REPO LINKS
-- Matt Group ADD REPO LINKS
+- (CMPUT404W23T04)[https://github.com/RonggangCui/SocialDistribution]
+- (CMPUT404W23T15)[https://github.com/hbheesetti/CMPUT404-project-socialdistribution]
+- (CMPUT404W23T03)[https://github.com/CMPUT404W23-bigger-yoshi/CMPUT404-project-socialdistribution]
 
 ## Restrictions
 
