@@ -187,12 +187,12 @@ Scenario Summary:
     - [ ] Slide when viewing as a follower
     - [ ] Add an image limit error message slide
     - [ ] Search slide
-    - [ ] Sharing profile slide (Designated to: Alinn) 
+    - [ ] Sharing profile slide
 - [ ] NodeJS Setup (Designated to: Kezziah) 
 - [ ] MongoDB Setup (Designated to: Tommy) 
 - [ ] React Setup (Designated to: Allan / Omar) 
 - [ ] Heroku Setup (Designated to: Omar)
-- [ ] Get Repos add to Wiki (Designated to: Kezziah) 
+- [x] Get Repos add to Wiki (Designated to: Kezziah) 
 - [ ] Get clarification on recent discussion (Designated to: Kezziah) 
 
 # ???
