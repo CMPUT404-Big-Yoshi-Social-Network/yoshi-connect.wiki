@@ -176,13 +176,13 @@ Scenario Summary:
     - 35 As an author I should be able to browse the public posts of everyone.
 
 ## Next week
-[ ] Add Sign Up slide, Comment section (w/ image on the left side and text only above the comments), outsourced posts slides ("embedded for videos"), follow requests same tab as notifications (only the 10 most recent notifications): comments, likes, follows), post view w/ text box and specifying text type (refer to User Stories and UML), add collapsing to provide about me, etc in profile slide, slide when viewing as a friend, slide when viewing as a follower, add an image limit error message slide, search slide, sharing profile slide (Designated to: Alinn) 
-[ ] NodeJS Setup (Designated to: Kezziah) 
-[ ] MongoDB Setup (Designated to: Tommy) 
-[ ] React Setup (Designated to: Allan / Omar) 
-[ ] Heroku Setup (Designated to: Omar)
-[ ] Get Repos add to Wiki (Designated to: Kezziah) 
-[ ] Get clarification on recent discussion (Designated to: Kezziah) 
+- [ ] Add Sign Up slide, Comment section (w/ image on the left side and text only above the comments), outsourced posts slides ("embedded for videos"), follow requests same tab as notifications (only the 10 most recent notifications): comments, likes, follows), post view w/ text box and specifying text type (refer to User Stories and UML), add collapsing to provide about me, etc in profile slide, slide when viewing as a friend, slide when viewing as a follower, add an image limit error message slide, search slide, sharing profile slide (Designated to: Alinn) 
+- [ ] NodeJS Setup (Designated to: Kezziah) 
+- [ ] MongoDB Setup (Designated to: Tommy) 
+- [ ] React Setup (Designated to: Allan / Omar) 
+- [ ] Heroku Setup (Designated to: Omar)
+- [ ] Get Repos add to Wiki (Designated to: Kezziah) 
+- [ ] Get clarification on recent discussion (Designated to: Kezziah) 
 
 # ???
 
