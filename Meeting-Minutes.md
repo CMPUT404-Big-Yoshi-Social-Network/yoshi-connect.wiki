@@ -145,42 +145,50 @@ Scenario Summary:
         - Express.js
     - MongoDB (Database) 
     - ReactJS w/ Bootstrap (Frontend) 
-- Project 1 Tasks: 
-0	As an author I want to make public posts.
-1	As an author I want to edit public posts.
-2	As an author, posts I create can link to images.
-3	As an author, posts I create can be images.
-4	As a server admin, images can be hosted on my server.
-5	As an author, posts I create can be private to another author.
-6	As an author, posts I create can be private to my friends.
-9	As an author, posts I make can be in simple plain text.
-10	As an author, posts I make can be in CommonMark.
-12	As a server admin, I want to host multiple authors on my server.
-14	As an author, I want to pull in my GitHub activity to my “stream”.
-15	As an author, I want to post posts to my “stream”.
-16	As an author, I want to delete my own public posts.
-17	As an author, I want to befriend local authors.
-19	As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public]
-20	As an author, when someone sends me a friends only-post I want to see the likes.
-22*	As an author, I want un-befriend local authors.
-23	As an author, I want to be able to use my web-browser to manage my profile.
-24	As an author, I want to be able to use my web-browser to manage/author my posts.
-25	As a server admin, I want to be able add, modify, and remove authors.
-27	As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
-28	As a server admin, I want a restful interface for most operations.
-29	As an author, other authors cannot modify my public post.
-32	As an author, I want to like posts that I can access.
-33	As an author, my server will know about my friends.
-34	As an author, When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend.
-34	As an author, I want to know if I have friend requests.
-35	As an author I should be able to browse the public posts of everyone.
-
+- Project 1 Tasks:
+    - 0	As an author I want to make public posts.
+    - 1	As an author I want to edit public posts.
+    - 2	As an author, posts I create can link to images.
+    - 3	As an author, posts I create can be images.
+    - 4	As a server admin, images can be hosted on my server.
+    - 5	As an author, posts I create can be private to another author.
+    - 6	As an author, posts I create can be private to my friends.
+    - 9	As an author, posts I make can be in simple plain text.
+    - 10 As an author, posts I make can be in CommonMark.
+    - 12 As a server admin, I want to host multiple authors on my server.
+    - 14 As an author, I want to pull in my GitHub activity to my “stream”.
+    - 15 As an author, I want to post posts to my “stream”.
+    - 16 As an author, I want to delete my own public posts.
+    - 17 As an author, I want to befriend local authors.
+    - 19 As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public]
+    - 20 As an author, when someone sends me a friends only-post I want to see the likes.
+    - 22* As an author, I want un-befriend local authors.
+    - 23 As an author, I want to be able to use my web-browser to manage my profile.
+    - 24 As an author, I want to be able to use my web-browser to manage/author my posts.
+    - 25 As a server admin, I want to be able add, modify, and remove authors.
+    - 27 As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
+    - 28 As a server admin, I want a restful interface for most operations.
+    - 29 As an author, other authors cannot modify my public post.
+    - 32 As an author, I want to like posts that I can access.
+    - 33 As an author, my server will know about my friends.
+    - 34 As an author, When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend.
+    - 34 As an author, I want to know if I have friend requests.
+    - 35 As an author I should be able to browse the public posts of everyone.
 
 ## Next week
-- Add Sign Up slide, Comment section (w/ image on the left side and text only above the comments), outsourced posts slides ("embedded for videos"), follow requests same tab as notifications (only the 10 most recent notifications): comments, likes, follows), post view w/ text box and specifying text type (refer to User Stories and UML), add collapsing to provide about me, etc in profile slide, slide when viewing as a friend, slide when viewing as a follower, add an image limit error message slide, search slide, sharing profile slide (Designated to: Alinn) 
-- NodeJS Setup (Designated to: Kezziah) 
-- MongoDB Setup (Designated to: Tommy) 
-- React Setup (Designated to: Allan / Omar) 
-- Heroku Setup (Designated to: Omar)
-- Get Repos add to Wiki (Designated to: Kezziah) 
-- Get clarification on recent discussion (Designated to: Kezziah) 
+[ ] Add Sign Up slide, Comment section (w/ image on the left side and text only above the comments), outsourced posts slides ("embedded for videos"), follow requests same tab as notifications (only the 10 most recent notifications): comments, likes, follows), post view w/ text box and specifying text type (refer to User Stories and UML), add collapsing to provide about me, etc in profile slide, slide when viewing as a friend, slide when viewing as a follower, add an image limit error message slide, search slide, sharing profile slide (Designated to: Alinn) 
+[ ] NodeJS Setup (Designated to: Kezziah) 
+[ ] MongoDB Setup (Designated to: Tommy) 
+[ ] React Setup (Designated to: Allan / Omar) 
+[ ] Heroku Setup (Designated to: Omar)
+[ ] Get Repos add to Wiki (Designated to: Kezziah) 
+[ ] Get clarification on recent discussion (Designated to: Kezziah) 
+
+# ???
+
+## Agenda 
+- [ ] Pick 10/30 User Stories to do for the week (split by two)
+- [ ] Storyboard Updates and Upload
+
+## Notes
+- Deadline for Project 1: Mar 3, 2023
