@@ -177,16 +177,16 @@ Scenario Summary:
 
 ## Next week
 - Slides to add: (Designated to: Alinn) 
-    - [ ] Add Sign Up
-    - [ ] Comment section (w/ image on the left side and text only above the comments) 
+    - [x] Add Sign Up
+    - [x] Comment section (w/ image on the left side and text only above the comments) 
     - [ ] Outsourced posts slides ("embedded for videos")
-    - [ ] Follow requests same tab as notifications (only the 10 most recent notifications): comments, likes, follows)
+    - [x] Follow requests same tab as notifications (only the 10 most recent notifications): comments, likes, follows)
     - [ ] Post view w/ text box and specifying text type (refer to User Stories and UML)
     - [ ] Add collapsing to provide about me, etc in profile
-    - [ ] Slide when viewing as a friend
+    - [x] Slide when viewing as a friend
     - [ ] Slide when viewing as a follower
     - [ ] Add an image limit error message slide
-    - [ ] Search slide
+    - [x] Search slide
     - [ ] Sharing profile slide
 - [ ] NodeJS Setup (Designated to: Kezziah) 
 - [ ] MongoDB Setup (Designated to: Tommy) 
