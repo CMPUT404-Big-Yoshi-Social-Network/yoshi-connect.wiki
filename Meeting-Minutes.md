@@ -238,7 +238,7 @@ Scenario Summary:
 ## Next Week
 - Tasks for Tommy and KC 
     - Create server admin page 
-    - Create authors and save them in database 
+    - Create authors and save them in database (Login / Sign Up) 
     - 12 As a server admin, I want to host multiple authors on my server.
     - 25 As a server admin, I want to be able add, modify, and remove authors.
     - 27 As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
