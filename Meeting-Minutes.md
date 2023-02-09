@@ -237,25 +237,25 @@ Scenario Summary:
 
 ## Next Week
 - Tasks for Tommy and KC 
-    - Create server admin page 
-    - Create authors and save them in database (Login / Sign Up) 
-    - 12 As a server admin, I want to host multiple authors on my server.
-    - 25 As a server admin, I want to be able add, modify, and remove authors.
-    - 27 As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
-    - 28 As a server admin, I want a restful interface for most operations
-    - 4	As a server admin, images can be hosted on my server.
+    - [ ] Create server admin page 
+    - [ ] Create authors and save them in database (Login / Sign Up) 
+    - [ ] 12 As a server admin, I want to host multiple authors on my server.
+    - [ ] 25 As a server admin, I want to be able add, modify, and remove authors.
+    - [ ] 27 As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
+    - [ ] 28 As a server admin, I want a restful interface for most operations
+    - [ ] 4	As a server admin, images can be hosted on my server.
 - Tasks for Alinn
-    - 34 As an author, When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend.
-    - Unit Testing
+    - [ ] 34 As an author, When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend.
+    - [ ] Unit Testing
 - Tasks for Omar 
-    - 0	As an author I want to make public posts.
-    - 1	As an author I want to edit public posts.
+    - [ ] 0	As an author I want to make public posts.
+    - [ ] 1	As an author I want to edit public posts.
 - Tasks for Allan 
-    - 2	As an author, posts I create can link to images.
-    - 3	As an author, posts I create can be images.
-- [ ] Heroku Accounts (Designated to: Alinn, Kezziah) 
-- [ ] Add MongoDB (Designated to: Alinn, Kezziah, Omar, Allan)
-- [ ] Get clarification on recent discussion (Designated to: Kezziah) 
+    - [ ] 2	As an author, posts I create can link to images.
+    - [ ] 3	As an author, posts I create can be images.
+- [ ] Heroku Accounts (Designated to: Alinn, Kezziah (done)) 
+- [ ] Add MongoDB (Designated to: Alinn, Kezziah (done), Omar (done), Allan (done))
+- [x] Get clarification on recent discussion (Designated to: Kezziah) 
 - Slides To Make (Designated to: Alinn)
     - [ ] Sign Up slide: Add username, remove sign-up with only username and password (no other options like using Google) 
         - [ ] After pressing OK -> (Background: Public Feed) Presenting pop-up: Prompt to add friends -> Press Next -> Add activity (e.g., GitHub) -> Press Finish
