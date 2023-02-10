@@ -253,8 +253,8 @@ Scenario Summary:
 - Tasks for Allan 
     - [ ] 2	As an author, posts I create can link to images.
     - [ ] 3	As an author, posts I create can be images.
-- [ ] Heroku Accounts (Designated to: Alinn, Kezziah (done)) 
-- [ ] Add MongoDB (Designated to: Alinn, Kezziah (done), Omar (done), Allan (done))
+- [x] Heroku Accounts (Designated to: Alinn (done), Kezziah (done)) 
+- [x] Add MongoDB (Designated to: Alinn (done), Kezziah (done), Omar (done), Allan (done))
 - [x] Get clarification on recent discussion (Designated to: Kezziah) 
 - Slides To Make (Designated to: Alinn)
     - [ ] Sign Up slide: Add username, remove sign-up with only username and password (no other options like using Google) 
