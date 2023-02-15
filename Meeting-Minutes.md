@@ -286,7 +286,7 @@ Scenario Summary:
 - [ ] Demo what has been completed 
 - [x] Handling Frontend assign
 - [x] Handling Unit Tests assign 
-- [ ] Assign smaller issues in admin-setup PR
+- [x] Assign smaller issues in admin-setup PR
 
 ## Notes
 - Deadline for Project 1: Mar 3, 2023
@@ -327,3 +327,4 @@ Scenario Summary:
 
 ## Next Week
 - Immediate storyboards uploaded to Wiki (Designated to: Alinn)
+- Complete user stories for the week
