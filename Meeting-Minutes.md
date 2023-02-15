@@ -191,7 +191,7 @@ Scenario Summary:
 # 02/08/2023
 
 ## Agenda 
-- [ ] Pick 10/30 User Stories to do for the week (split by two)
+- [x] Pick 10/30 User Stories to do for the week (split by two)
 - [x] Storyboard Updates and Upload
 
 ## Notes
@@ -237,12 +237,12 @@ Scenario Summary:
 
 ## Next Week
 - Tasks for Tommy and KC 
-    - [ ] Create server admin page 
-    - [ ] Create authors and save them in database (Login / Sign Up) 
-    - [ ] 12 As a server admin, I want to host multiple authors on my server.
+    - [x] Create server admin page 
+    - [x] Create authors and save them in database (Login / Sign Up) 
+    - [x] 12 As a server admin, I want to host multiple authors on my server.
     - [ ] 25 As a server admin, I want to be able add, modify, and remove authors.
-    - [ ] 27 As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
-    - [ ] 28 As a server admin, I want a restful interface for most operations
+    - [x] 27 As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
+    - [x] 28 As a server admin, I want a restful interface for most operations
     - [ ] 4	As a server admin, images can be hosted on my server.
 - Tasks for Alinn
     - [ ] 34 As an author, When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend.
@@ -276,3 +276,54 @@ Scenario Summary:
     - [ ] Make notes on the left and right bar 
     - [ ] Dropdown notifications on the top bar and remove from right-side bar 
 - [ ] Storyboards Uploaded (Designated to: Alinn)
+
+# 02/15/2023
+
+## Agenda 
+- [x] Pick 20/30 User Stories to do for the week (split by two)
+- [x] Mark Completed User Stories in Project
+- [x] Storyboard Updates and Upload
+- [ ] Demo what has been completed 
+- [x] Handling Frontend assign
+- [x] Handling Unit Tests assign 
+- [ ] Assign smaller issues in admin-setup PR
+
+## Notes
+- Deadline for Project 1: Mar 3, 2023
+
+- Project 1 Tasks:
+    - Tommy: 
+        - 25 As a server admin, I want to be able add, modify, and remove authors.
+        - 4	As a server admin, images can be hosted on my server.
+    - Kezziah
+        - 34 As an author, When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend.
+        - 17 As an author, I want to befriend local authors.
+        - 22* As an author, I want un-befriend local authors.
+        - 34 As an author, I want to know if I have friend requests.
+        - 33 As an author, my server will know about my friends.
+        - 19 As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public]
+    - Allan / Tommy
+        - 0	As an author I want to make public posts.
+        - 1	As an author I want to edit public posts.
+        - 2	As an author, posts I create can link to images.
+        - 3	As an author, posts I create can be images.
+        - 9	As an author, posts I make can be in simple plain text.
+        - 16 As an author, I want to delete my own public posts.
+        - 15 As an author, I want to post posts to my “stream”.
+        - 29 As an author, other authors cannot modify my public post.
+        - 32 As an author, I want to like posts that I can access.
+    - Omar / Alinn 
+        - Frontend / Unit Testing
+
+    - **Upcoming Weeks**:
+    - 35 As an author I should be able to browse the public posts of everyone.
+    - 10 As an author, posts I make can be in CommonMark.
+    - 14 As an author, I want to pull in my GitHub activity to my “stream”.
+    - 5	As an author, posts I create can be private to another author.
+    - 6	As an author, posts I create can be private to my friends.
+    - 20 As an author, when someone sends me a friends only-post I want to see the likes.
+    - 23 As an author, I want to be able to use my web-browser to manage my profile.
+    - 24 As an author, I want to be able to use my web-browser to manage/author my posts.
+
+## Next Week
+- Immediate storyboards uploaded to Wiki (Designated to: Alinn)
