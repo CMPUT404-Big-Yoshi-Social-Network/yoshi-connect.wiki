@@ -283,7 +283,7 @@ Scenario Summary:
 - [x] Pick 20/30 User Stories to do for the week (split by two)
 - [x] Mark Completed User Stories in Project
 - [x] Storyboard Updates and Upload
-- [ ] Demo what has been completed 
+- [x] Demo what has been completed 
 - [x] Handling Frontend assign
 - [x] Handling Unit Tests assign 
 - [x] Assign smaller issues in admin-setup PR
