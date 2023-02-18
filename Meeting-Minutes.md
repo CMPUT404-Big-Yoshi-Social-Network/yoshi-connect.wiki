@@ -260,10 +260,10 @@ Scenario Summary:
     - [ ] Sign Up slide: Add username, remove sign-up with only username and password (no other options like using Google) 
         - [ ] After pressing OK -> (Background: Public Feed) Presenting pop-up: Prompt to add friends -> Press Next -> Add activity (e.g., GitHub) -> Press Finish
     - [ ] Settings 
-    - [ ] Remove "Title" for posts in profile slide 
+    - [x] Remove "Title" for posts in profile slide 
     - [ ] Viewing your own profile slide 
-    - [ ] Note about the Yoshi Connect button on top-left corner (where it clicks to)
-    - [ ] Friend Feed (Friends list on the left-side -> white instead of green)
+    - [x] Note about the Yoshi Connect button on top-left corner (where it clicks to) -- goes to the main page (public feed)
+    - [x] Friend Feed (Friends list on the left-side -> white instead of green)
         - [ ] Add a slide should the user clicking a friend in Friends List and going to Friend Profile
     - [ ] Outsourced posts slides ("embedded for videos")
     - [ ] Post view w/ text box and specifying text type (refer to User Stories and UML)
@@ -272,9 +272,9 @@ Scenario Summary:
     - [ ] Review the post User Stories to update the specs in the post making slide 
     - [ ] Add an image limit error message slide
     - [ ] Sharing profile slide
-    - [ ] Search section to be on top bar; remove from right-tab 
+    - [x] Search section to be on top bar; remove from right-tab 
     - [ ] Make notes on the left and right bar 
-    - [ ] Dropdown notifications on the top bar and remove from right-side bar 
+    - [x] Dropdown notifications on the top bar and remove from right-side bar 
 - [ ] Storyboards Uploaded (Designated to: Alinn)
 
 # 02/15/2023
