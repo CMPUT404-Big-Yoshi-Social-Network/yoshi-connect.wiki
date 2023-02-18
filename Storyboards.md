@@ -1,6 +1,6 @@
-# ADMIN
-## Log In
-# USER
+# Admin
+### Log In
+# User
 ## Welcome
 ![00 welcome](https://user-images.githubusercontent.com/96447342/219853019-dfdde245-1ece-49d5-9103-a469e276b51d.png)
 ## Log In
