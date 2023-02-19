@@ -40,5 +40,5 @@
 ## 403 Status Code
 ![20 code_403](https://user-images.githubusercontent.com/96447342/219937181-0ec59496-1c89-4ecc-8baf-2cf2dc014d1f.png)
 ## 404 Status Code
-![20 code_403](https://user-images.githubusercontent.com/96447342/219937191-92ea6718-17e7-4c51-8f7f-3c699ad3e51b.png)
+![21 code_404](https://user-images.githubusercontent.com/96447342/219937260-2fdd9969-5893-4f4b-8315-8ca857a859e3.png)
 
