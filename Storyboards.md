@@ -27,3 +27,18 @@
 ![11 notifications](https://user-images.githubusercontent.com/96447342/219853048-9a3d7fd5-c297-4f18-bbcf-a585b0a0ff5c.png)
 ## Image Post
 ![12 image_post](https://user-images.githubusercontent.com/96447342/219853049-dddd8df7-d1c2-4188-9898-6f4e4acfa0cc.png)
+## Settings - Account Details
+![15 settings_account](https://user-images.githubusercontent.com/96447342/219937117-3ed34d3f-7dbd-4beb-9644-0e02745aa03c.png)
+## Settings - Password
+![16 settings_pwd](https://user-images.githubusercontent.com/96447342/219937125-02247ac5-fe39-4ddf-97cc-8f743ba889a8.png)
+## Settings - GitHub
+![17 settings_github](https://user-images.githubusercontent.com/96447342/219937140-3186e530-3c88-4d85-b123-5c4506e84772.png)
+## 400 Status Code
+![18 code_400](https://user-images.githubusercontent.com/96447342/219937157-c45a7b3d-25a7-4550-986d-89383efd63b4.png)
+## 401 Status Code
+![19 code_401](https://user-images.githubusercontent.com/96447342/219937166-d19ccc7e-177c-4ee5-8677-8814bd496f7b.png)
+## 403 Status Code
+![20 code_403](https://user-images.githubusercontent.com/96447342/219937181-0ec59496-1c89-4ecc-8baf-2cf2dc014d1f.png)
+## 404 Status Code
+![20 code_403](https://user-images.githubusercontent.com/96447342/219937191-92ea6718-17e7-4c51-8f7f-3c699ad3e51b.png)
+
