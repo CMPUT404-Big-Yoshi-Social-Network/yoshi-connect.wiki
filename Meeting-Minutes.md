@@ -257,18 +257,18 @@ Scenario Summary:
 - [x] Add MongoDB (Designated to: Alinn (done), Kezziah (done), Omar (done), Allan (done))
 - [x] Get clarification on recent discussion (Designated to: Kezziah) 
 - Slides To Make (Designated to: Alinn)
-    - [ ] Sign Up slide: Add username, remove sign-up with only username and password (no other options like using Google) 
+    - [x] Sign Up slide: Add username, remove sign-up with only username and password (no other options like using Google) 
         - [ ] After pressing OK -> (Background: Public Feed) Presenting pop-up: Prompt to add friends -> Press Next -> Add activity (e.g., GitHub) -> Press Finish
-    - [ ] Settings 
+    - [x] Settings 
     - [x] Remove "Title" for posts in profile slide 
-    - [ ] Viewing your own profile slide 
+    - [] Viewing your own profile slide 
     - [x] Note about the Yoshi Connect button on top-left corner (where it clicks to) -- goes to the main page (public feed)
     - [x] Friend Feed (Friends list on the left-side -> white instead of green)
-        - [ ] Add a slide should the user clicking a friend in Friends List and going to Friend Profile
+        - [x] Add a slide should the user clicking a friend in Friends List and going to Friend Profile
     - [ ] Outsourced posts slides ("embedded for videos")
     - [ ] Post view w/ text box and specifying text type (refer to User Stories and UML)
-    - [ ] Add collapsing to provide about me, etc in profile
-    - [ ] Slide when viewing as a follower
+    - [x] Add about me in profile
+    - [x] Slide when viewing as a follower
     - [ ] Review the post User Stories to update the specs in the post making slide 
     - [ ] Add an image limit error message slide
     - [ ] Sharing profile slide
