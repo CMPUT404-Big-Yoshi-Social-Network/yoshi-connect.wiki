@@ -328,3 +328,38 @@ Scenario Summary:
 ## Next Week
 - Immediate storyboards uploaded to Wiki (Designated to: Alinn)
 - Complete user stories for the week
+
+# 03/27/2023
+
+## Agenda 
+- Split remaining User Stories 
+- Check what we have completed 
+
+## Notes
+- Deadline for Project 1: Mar 3, 2023
+
+- Project 1 Tasks:
+    - Tommy: 
+        - 25 As a server admin, I want to be able add, modify, and remove authors.
+        - 4	As a server admin, images can be hosted on my server.
+    - Kezziah
+        - 22* As an author, I want un-befriend local authors.
+        - 19 As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public]
+    - Allan / Tommy
+        - 2	As an author, posts I create can link to images.
+        - 3	As an author, posts I create can be images.
+        - 15 As an author, I want to post posts to my “stream”.
+        - 32 As an author, I want to like posts that I can access.
+        - Swagger.io
+        - 10 As an author, posts I make can be in CommonMark.
+        - 5	As an author, posts I create can be private to another author.
+        - 6	As an author, posts I create can be private to my friends.
+        - 35 As an author I should be able to browse the public posts of everyone.
+        - 20 As an author, when someone sends me a friends only-post I want to see the likes.
+    - Omar / Alinn 
+        - Frontend / Unit Testing
+        - 24 As an author, I want to be able to use my web-browser to manage/author my posts.
+        - 23 As an author, I want to be able to use my web-browser to manage my profile.
+
+## Next Week
+- Complete user stories for the week
