@@ -1,5 +1,20 @@
 # Admin
-## Log In
+## User Dashboard
+![00 admin_user_dashboard](https://user-images.githubusercontent.com/96447342/222395414-3eba351b-f767-4844-88bd-808fd4459b65.png)
+## Admin Dashboard
+![00 admin_dahsboard](https://user-images.githubusercontent.com/96447342/222395380-47ffbe99-f337-4f08-9def-d021ded8059c.png)
+## Admins
+![00 adimin_admins](https://user-images.githubusercontent.com/96447342/222395480-3d799744-72ac-421d-b270-946027967d24.png)
+## Users
+![00 admin_users](https://user-images.githubusercontent.com/96447342/222395452-3a74b306-7b80-4d75-be5b-a24d5a697929.png)
+## View User
+![00 admin_user_profile](https://user-images.githubusercontent.com/96447342/222395683-c04ac7a8-f861-4db9-b18d-2190a3aea5f4.png)
+## Make User Admin
+![00 admin_make_admin](https://user-images.githubusercontent.com/96447342/222395776-3dc3740c-2635-4f52-8f11-dec23031522e.png)
+## New Admin
+![00 admin_new_admin](https://user-images.githubusercontent.com/96447342/222395749-d8e043b7-64a4-488a-b12b-cc930e44170b.png)
+## Admin Options
+![00 admin_admins_options](https://user-images.githubusercontent.com/96447342/222395796-40a0b29f-294c-4118-80b2-60f2de40130c.png)
 # User
 ## Welcome
 ![00 welcome](https://user-images.githubusercontent.com/96447342/219853019-dfdde245-1ece-49d5-9103-a469e276b51d.png)
@@ -41,4 +56,5 @@
 ![20 code_403](https://user-images.githubusercontent.com/96447342/219937181-0ec59496-1c89-4ecc-8baf-2cf2dc014d1f.png)
 ## 404 Status Code
 ![21 code_404](https://user-images.githubusercontent.com/96447342/219937260-2fdd9969-5893-4f4b-8315-8ca857a859e3.png)
+
 
