@@ -42,6 +42,11 @@
 ![11 notifications](https://user-images.githubusercontent.com/96447342/219853048-9a3d7fd5-c297-4f18-bbcf-a585b0a0ff5c.png)
 ## Image Post
 ![12 image_post](https://user-images.githubusercontent.com/96447342/219853049-dddd8df7-d1c2-4188-9898-6f4e4acfa0cc.png)
+## Create Post
+![24 create_post](https://user-images.githubusercontent.com/96447342/223640539-32763cbf-d63d-4212-902e-ec2f92de80e1.png)
+![25 create_post](https://user-images.githubusercontent.com/96447342/223640547-5182510a-440a-427a-8305-71bcdf785c1a.png)
+![26 create_post](https://user-images.githubusercontent.com/96447342/223640556-1ee4fcbf-aeed-46d3-bcf2-d0fd08af4520.png)
+![27 create_post](https://user-images.githubusercontent.com/96447342/223640563-1867f172-b626-48ce-8f80-9eaa8a5a08b9.png)
 ## Settings - Account Details
 ![15 settings_account](https://user-images.githubusercontent.com/96447342/219937117-3ed34d3f-7dbd-4beb-9644-0e02745aa03c.png)
 ## Settings - Password
