@@ -329,7 +329,7 @@ Scenario Summary:
 - Immediate storyboards uploaded to Wiki (Designated to: Alinn)
 - Complete user stories for the week
 
-# 03/27/2023
+# 02/27/2023
 
 ## Agenda 
 - Split remaining User Stories 
@@ -363,3 +363,64 @@ Scenario Summary:
 
 ## Next Week
 - Complete user stories for the week
+
+# 03/8/2023
+
+## Agenda 
+- Review TA feedback
+- Backend Refactor and Migration 
+- Frontend improvements 
+- Testing Implications (Backend / Frontend) 
+
+## Notes
+- Testing (*Make sure that the response to a request is sending back the correct status) 
+    - Backend: 
+        - Trying to send request (follow) to itself (Author)
+        - Requesting image / post that does not exist 
+        - Checking authentication (Admin / Regular) 
+    - Frontend: 
+        - Checking buttons appear or disappear based on state
+        - No scroll bars in unnecessary places 
+        - Error pages sent when needed 
+        - Upload image even if cancel post 
+        - Deleting post is deleted in database (not accessible anymore on Frontend
+    - Backend / Frontend: JS Injection 
+- Documentation 
+    - openAPI requires more details and consistency in descriptions 
+        - Add examples 
+    - Style Guide for coding conventions and documentation conventions 
+- Frontend Refactor (UI)
+    - Add system statuses when necessary 
+    - Stop flickering when switching between pages 
+    - Stop requirement to refresh to see change 
+    - Simplify components (sharing components, remove redundancies) 
+    - Welcome -> Public Feed (Not logged in) UI
+- Frontend Refactor (Request) 
+    - Axios refactor from ```req.body.data``` to ```req.body```
+    - Add activate and deactivate functionality and have it as a REQUIREMENT before the signed up user can access YoshiConnect
+    - Welcome -> Public Feed (Not logged in) functionality
+- Backend Refactor 
+    - Migrate endpoints
+    - Update URLs
+    - Connect ot Frontend
+- User Stories
+    1. #37: Access to unlisted posts 
+    2. #24, #10, #14: Sharing functionality
+    3. #16: CommonMark
+    4. #8: Image Links (Clarify) 
+    5. #12
+- Storyboard
+    - Add a storyboard replacing the Welcome screen with the Public Feed (not logged in) 
+    - Adding animations and depth to the User Interface
+- Backend / Frontend: 
+    - Cutting down requests 
+## Next Week
+- Testing in Notes (Designated to: Allan) 
+- Documentation in Notes (Designated to: Alinn) 
+- Frontend Refactor (UI) (Designated to: Omar / Alinn) 
+- Frontend Refactor (Request) (Designated to: Kezziah)
+- Backend Refactor (Designated to: Kezziah / Tommy) 
+- User Stories: 1, 2, 5 (Designated to: Kezziah) 
+- User Stories: 3 (Designated to: Tommy) 
+- User Stories: 4 (Designated to: Allan) 
+- Backend / Frontend (Designated to: Tommy / Kezziah) 
