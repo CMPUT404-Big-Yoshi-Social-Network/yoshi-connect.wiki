@@ -4,13 +4,13 @@
 
 ## Routes
 
-   /**
-    Description: 
-    Associated Endpoint: (for example: /authors/:authorid)
-    Request Type: 
-    Request Body: (for example: { username: kc, email: 123@aulenrta.ca })
-    Return: 200 Status (or maybe it's a JSON, specify what that JSON looks like)
-    */
+   `/**`
+    `Description: `
+    `Associated Endpoint: (for example: /authors/:authorid)`
+    `Request Type: `
+    `Request Body: (for example: { username: kc, email: 123@aulenrta.ca })`
+    `Return: 200 Status (or maybe it's a JSON, specify what that JSON looks like)`
+    `*/`
 
 
 ## Backend + Frontend
