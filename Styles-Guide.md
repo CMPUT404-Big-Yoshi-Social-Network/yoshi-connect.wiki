@@ -8,7 +8,7 @@
     Description:
     Associated Endpoint: (for example: /authors/:authorid)
     Request Type:
-    Request Body: (for example: { username: kc, email: 123@aulenrta.ca })
+    Request Body: (for example: { username: 123, email: 123@gmail.com })
     Return: 200 Status (or maybe it's a JSON, specify what that JSON looks like)
     */
 ```
