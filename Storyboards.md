@@ -16,12 +16,12 @@
 ## Admin Options
 ![00 admin_admins_options](https://user-images.githubusercontent.com/96447342/222395796-40a0b29f-294c-4118-80b2-60f2de40130c.png)
 # User
-## Welcome
-![00 welcome](https://user-images.githubusercontent.com/96447342/219853019-dfdde245-1ece-49d5-9103-a469e276b51d.png)
+## Welcome -- No Profile Public Feed
+![public_feed_no_profile](https://user-images.githubusercontent.com/96447342/228036897-1e75e8b5-4947-412a-b408-a7f68df37e69.png)
 ## Log In
-![01 log_in](https://user-images.githubusercontent.com/96447342/219853026-03cf2039-9ca5-4e37-882a-1a6d6e3b7099.png)
+![login](https://user-images.githubusercontent.com/96447342/228036926-6dcabecb-ccc3-4dce-b929-7986e920cac1.png)
 ## Sign Up
-![02 sign_up](https://user-images.githubusercontent.com/96447342/219853030-dfaa8938-606c-44b9-871a-2948c488ae3b.png)
+![sign_up](https://user-images.githubusercontent.com/96447342/228036957-be7c0fb0-cc56-47df-bc26-428a09cd104f.png)
 ## Public Feed
 ![03 public_feed](https://user-images.githubusercontent.com/96447342/219853032-8a20f43a-ea57-427f-aeee-e47d3accc7c0.png)
 ## Friends Feed
